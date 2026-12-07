@@ -1,1 +1,1 @@
-To get started either click the windows version or mac version and download the contents. Video demos are also available in a folder on Main.
+To get started either click the windows version or mac version and download the contents. Video demo and slide presentation are also available in the main folder.
